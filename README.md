@@ -33,3 +33,27 @@ This project fulfills all requirements from the *React Assignment – Build a To
 - **Tailwind CSS** for styling
 - **localStorage** for data persistence
 
+## 📁 Folder Structure
+react-todo/
+├── index.html
+├── package.json
+├── tailwind.config.cjs
+├── postcss.config.cjs
+├── vite.config.js
+└── src/
+├── main.jsx
+├── App.jsx
+├── components/
+│ └── TodoItem.jsx
+└── index.css
+
+
+---
+
+## ⚙️ Setup Instructions
+
+1. **Initialize Project (Vite + React)**
+   ```bash
+   npm create vite@latest react-todo -- --template react
+   cd react-todo
+
